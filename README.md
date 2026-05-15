@@ -42,4 +42,4 @@ The system groups customers into:
 - Low Value Customers
 
 ## Developed By
-Chirag BP
+Shivprasad H
